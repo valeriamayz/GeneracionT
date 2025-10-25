@@ -1,0 +1,20 @@
+body {
+  background-image: url("fondo.jpeg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  cursor: none; /* oculta el cursor */
+}
+
+.tracker {
+  position: fixed;
+  width: 120px;
+  height: 120px;
+  top: 0;
+  left: 0;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  transition: top 0.1s ease, left 0.1s ease;
+}

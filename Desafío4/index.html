@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Puedo jubilarme</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>¿Puedo jubilarme?</h1>
+    <form onsubmit="calcular(event)">
+      <input type="number" id="edad" placeholder="Ingresa tu edad" required>
+      <input type="number" id="aportes" placeholder="Años de aportes" required>
+      <button type="submit">Calcular</button>
+    </form>
+    <div class="resultado" id="resultado"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

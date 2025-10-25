@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafío FizzBuzz 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Desafío FizzBuzz 2</h1>
+    <form onsubmit="fizzBuzz2(event)">
+      <input type="text" id="palabra1" placeholder="Palabra 1 (Fizz)" required>
+      <input type="text" id="palabra2" placeholder="Palabra 2 (Buzz)" required>
+      <input type="number" id="fizzNum" placeholder="Múltiplo palabra 1" required>
+      <input type="number" id="buzzNum" placeholder="Múltiplo palabra 2" required>
+      <input type="number" id="limite" placeholder="Número hasta donde contar" required>
+      <button type="submit">Ejecutar</button>
+    </form>
+    <div class="resultado" id="resultado"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

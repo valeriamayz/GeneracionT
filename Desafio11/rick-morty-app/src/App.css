@@ -1,0 +1,11 @@
+.app-container {
+  text-align: center;
+  margin: 2em auto;
+  max-width: 1000px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  color: #2b2b2b;
+  margin-bottom: 1.5em;
+}

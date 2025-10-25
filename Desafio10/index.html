@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Actividad 9</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="post">
+    <div class="post-img">
+      <img src="https://wallpapers.com/images/hd/spiderman-background-oycfyb1ksermw921.jpg" alt="Spiderman">
+    </div>
+
+    <div class="post-content">
+      <p>¡Mi primer post en Reactbook!</p>
+
+      <div class="reactions">
+        <button class="reaction-btn" id="likeBtn">💗<span id="like">0</span></button>
+        <button class="reaction-btn" id="graciosoBtn">🤣<span id="gracioso">0</span></button>
+        <button class="reaction-btn" id="sorprendidoBtn">😮<span id="sorprendido">0</span></button>
+      </div>
+
+      <div class="comment-section">
+        <input type="text" id="commentInput" maxlength="40" placeholder="Comentá">
+        <button id="commentBtn">Comentar</button>
+        <div id="errorMsg" class="error"></div>
+        <div class="comments-list" id="commentsList"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

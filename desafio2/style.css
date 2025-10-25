@@ -1,0 +1,41 @@
+/*Imperio*/
+.Imperio {
+  background-color: red;
+}
+
+/*Rebeldes*/
+.Rebeldes {
+  background-color: blue;
+}
+
+/* Darth Vader */
+#DarthVader {
+  font-size: 2em;
+}
+
+/*Luke Skywalker */
+#Luke {
+  font-style: italic;
+}
+
+/*Soldados */
+.Soldados {
+  border: 2px dashed black;
+  letter-spacing: 2px;
+}
+
+/*Apoyo*/
+.Apoyo {
+  text-align: center;
+}
+
+/*Naves*/
+.Naves {
+  text-transform: uppercase;
+}
+
+/* Droides */
+.Droides img {
+  display: block;
+  margin: 0 auto;
+}

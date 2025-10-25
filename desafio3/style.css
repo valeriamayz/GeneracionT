@@ -1,0 +1,39 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #8271b1;
+  color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.contenedor {
+  padding: 40px;
+}
+
+.imagen {
+  width: 80%;
+  max-width: 600px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.opciones {
+  margin-top: 20px;
+}
+
+.boton {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 24px;
+  background-color: #47216b;
+  color: white;
+  text-decoration: none;
+  font-size: 1.1em;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.boton:hover {
+  background-color: #43108f;
+}

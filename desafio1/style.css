@@ -1,0 +1,44 @@
+body {
+    background-color: #f0f0f0;
+    text-align: center;
+    padding-top: 30px;
+  }
+  
+  /* Sombrero */
+  .sombrero {
+    width: 120px;
+    height: 30px;
+    background-color: brown;
+    margin: 0 auto;
+    border-radius: 10px 10px 0 0;
+  }
+  
+  /* Cabeza */
+  .cabeza {
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    border-radius: 50% 50% 0 0;
+    border-top: 20px solid yellow;
+    margin: 0 auto;
+  }
+  
+  /* Cuerpo */
+  .cuerpo {
+    width: 150px;
+    height: 200px;
+    background-color: orange;
+    border-radius: 20px;
+    margin: 0 auto;
+  }
+  
+  /* Piernas */
+  .piernas {
+    width: 50px;
+    height: 150px;
+    background-color: red;
+    border-radius: 0 0 50% 50%;
+    border-bottom: 20px solid red;
+    margin: 0 auto;
+  }
+  
